@@ -2,7 +2,7 @@
   "externalBase": true,
   "schemaVersion": 3,
   "product": "RFClient",
-  "version": "2.0.0.136",
+  "version": "2.0.0.137",
   "variant": {
     "platform": "windows",
     "architecture": "x64",
@@ -6102,12 +6102,6 @@
       "recipeSha256": "c494630fac9cc8250ebb5a045eda64c06f81cca32822d633851444a77140311f"
     },
     {
-      "path": "RFClient/Content/MapImages/HD/README.md",
-      "size": 1332,
-      "sha256": "9dfe85a3f84c3bb933adc4ecbaa8a11e3d3f2679ebf6f1693ec0e47594fce9f5",
-      "recipeSha256": "29aaea8ccdd801e7fcb39f1d6068d1af27a3f797c7b1e0c650451fb7e1359964"
-    },
-    {
       "path": "RFClient/Content/Paks/global.ucas",
       "size": 3910208,
       "sha256": "640d019abbd4a3dbc0fcee338fb031f9a1a15d7837c208a40fcf6a466b0658e3",
@@ -6122,14 +6116,14 @@
     {
       "path": "RFClient/Content/Paks/pakchunk0-Windows.pak",
       "size": 18405096,
-      "sha256": "bc2fbf02fdf0046bf8e0176f62924fe9a6b71e0cc076a5b58a33860fccd1a365",
-      "recipeSha256": "bf1a4b1785ed86fc456071e8604332f60ef259b849223a70c6df91ffc9745d3c"
+      "sha256": "1d8c73b0d3ea8b2114d66cede35cfbb72be363fd1e43c5d2f2971f5b24057c02",
+      "recipeSha256": "ecb7c16688b9b6ce34efdfefd1475544a4b7654588fa3ee764ecf40583e7faef"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk0-Windows.sig",
       "size": 1396,
-      "sha256": "bb16c4ed15fc803e68295b9e4f8bd5392068bf41445c1eeeb82c3d8f10799498",
-      "recipeSha256": "81c37abaaa8a66a9069f71f67f8bc8a480fd13e26559934e0f4c2b26fc15b45e"
+      "sha256": "3f29c7fb1e1501edf9eb4f7414b57c28a8029a2f01ea9af1721aed8940e359ba",
+      "recipeSha256": "90537c27a8d9c1c1716fa7413b77775d0c52a227217733f181a5afb5463cb920"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk0-Windows.ucas",
@@ -8701,15 +8695,15 @@
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s23-Windows.ucas",
-      "size": 58742320,
-      "sha256": "8ef1448eac9bcc684ae1670fbef7afeb74ec8811b106bafd2552089e33ef3c65",
-      "recipeSha256": "f05d17f3d79c24d2ca3095f91d13fb84a9d65fdf87906405d9fc37a418d747a6"
+      "size": 58742240,
+      "sha256": "f68b6237495202ad731ca25b31c6762f6018a011d6ead9b4b17334eed3aacaba",
+      "recipeSha256": "07aac6758b2d80358abfaa6697631974678a57181056a2ce1a2eba08e830c65c"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s23-Windows.utoc",
       "size": 387812,
-      "sha256": "265ae7cc76d2b69f7ea25e40036389be0a0eae958b332ab7ec9493d392d88199",
-      "recipeSha256": "75a55147b78054194af6aa3071f25bd7b79fb288f98972f47214dcb65e015d82"
+      "sha256": "5ebe00bcf38fdb341cfe8e75c004c41515a15438d31ebcb96a892eab6a12bc70",
+      "recipeSha256": "d7e7111c4732b27be4db2793c4a9eee6390fea4a5302df713f1efaaafb574138"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s24-Windows.pak",
@@ -8725,15 +8719,15 @@
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s24-Windows.ucas",
-      "size": 65699280,
-      "sha256": "d613596b9023a6b78ea73cffb94073987541eec72ade42502edc98c8b29432a4",
-      "recipeSha256": "eb14a7ff761852e9f15ff64f441dde46e3c45ae595e8647d81b919162dabad66"
+      "size": 65699248,
+      "sha256": "a3a32d9e78f9d6ae6284f8987e97ae971d7377b94676f9c05713d0a8a44532ab",
+      "recipeSha256": "943aeb239031fff485e12478f5dd6b248385e6031914aecfdaba8d62a392e764"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s24-Windows.utoc",
       "size": 384918,
-      "sha256": "9d40f2f9e321800e57ef1635eb7b71825d5b620b2fd807579599fa26f1aaaa05",
-      "recipeSha256": "c7430a841a76326f38fd1f3157901d652dec22e381af72ed33448ee3a19db02c"
+      "sha256": "04f11d79f9ce62d26f6ea69c6d7aa606543bbb234757217e2d630a18163ec798",
+      "recipeSha256": "a681db11b445a3d178f93085a52e4144dd2931182e250e26e66eaaae9bb430ff"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s25-Windows.pak",
@@ -8749,15 +8743,15 @@
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s25-Windows.ucas",
-      "size": 67395792,
-      "sha256": "4c4b4c5a04aeb97a0620eb21989b9707f164ab70a5b122c18d12ea2221436a14",
-      "recipeSha256": "886baf4606065b6d464dd04441e2009893732a1798fdfc676f4d962451eeb0ff"
+      "size": 67395824,
+      "sha256": "5c0a38d38feca6b6524072b3ef92b49d2e1ca6d6728dd416400d4b58546860dd",
+      "recipeSha256": "b7e9f587cd6edef4e77fdffc159fa2278e2c7eaebe4b8d49a342910cadf90863"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s25-Windows.utoc",
       "size": 439636,
-      "sha256": "7607dd32576c32fbb0487b71291c056a7c013439b71bedf1d4f8860c55461b02",
-      "recipeSha256": "f9768e8418d8458076257a9870a58e5157a6718b11b39fe43881e9bb82f8b1aa"
+      "sha256": "a2367a613f4bbc4d08f3cdabc3ed945e0ed75b61e1ebe531203068c1d8f15b10",
+      "recipeSha256": "bcf5910fe80fa09d602cbf447c03ad7504fe11d6e97793a28552fe96b43df4d4"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s26-Windows.pak",
@@ -8773,15 +8767,15 @@
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s26-Windows.ucas",
-      "size": 63225920,
-      "sha256": "ba0d30e6f882b5a353da088fd8118d14e0f779a58a938ced9eec8291b25c6326",
-      "recipeSha256": "d78a2553d774e57fd5910ea9e0e3560b756417db8e456113bcb70a6917217611"
+      "size": 63225968,
+      "sha256": "2206ec89006505efbd6b3c0f9a132ca8c7c02c45bcf2b6e2ebde1cb4fa139dba",
+      "recipeSha256": "87856d530ea3fc2c0d8355afbf964267fb9ceb3167f15da7f4c11f7a89f72d32"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s26-Windows.utoc",
       "size": 367460,
-      "sha256": "c374093679baa8c7944c9418d02a5b2fdd84070a145b7217231d5cf870dd1282",
-      "recipeSha256": "d917c2d7f7a0b48b6980fbc25cf2dad9f0c01a706beda8f194da610aceb473e9"
+      "sha256": "e803b4c73079edbd2f495624a19b2c0349e7b6021d75e7e4d6997627430bfcee",
+      "recipeSha256": "4eb806434fe5270e7f15cab39946daca9ff0ff894c5964c44ac8f164b0ba1c36"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s27-Windows.pak",
@@ -8918,14 +8912,14 @@
     {
       "path": "RFClient/Content/Paks/pakchunk1_s31-Windows.ucas",
       "size": 67770336,
-      "sha256": "f6f1cf74adc64ad716867d79fc784d11b9b98b9613262c3555ca2e23ec06f10b",
-      "recipeSha256": "2d2759b4b4704a791532be10e82bf0108e51a9a972822c6e2eb3501540a54929"
+      "sha256": "e1bb559a83a56d48ecffcfbd7a188d46a5fdde94d85101caddbaca22ac2697d1",
+      "recipeSha256": "a69406db8b4b0cee7a98e9d25ac78cfded16a518f1108d3506a81162d4a5d201"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s31-Windows.utoc",
       "size": 392212,
-      "sha256": "0626aafde76c57b657a567d92834d7129d5a64863f42e66ff1a7c5aa7d1b30ef",
-      "recipeSha256": "fe65f4769250d620c72e111864b278ac422fd6618d0763c89c862986d8563d40"
+      "sha256": "3d5f57172a9ea413f1897aef3e134b30b550c68f81758fbebb41fcc9b9b33a77",
+      "recipeSha256": "3f276cbda8ddb164e4bde4afe4743595c39f1807454d0ddf4088e6e783133324"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s32-Windows.pak",
@@ -8941,15 +8935,15 @@
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s32-Windows.ucas",
-      "size": 58489888,
-      "sha256": "94baffcec4b31514f95c8afdb46338b755dbbf9f79f8b0bd20c02097756d2625",
-      "recipeSha256": "06b2564da78387ed23f09d3d76e46a5654a6f68683c0b19cb5ed1925ae411ae2"
+      "size": 58489792,
+      "sha256": "45e564b245a15ca541ab09214869840807494fb5b2dd95d90a61bbf2d2585054",
+      "recipeSha256": "a8fc2381566f31681bee633f86b4c2466abcb631397b7a96cfb9e4c6587328b5"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s32-Windows.utoc",
       "size": 176662,
-      "sha256": "ca35129ebbe09246cf074d78a344790e42df6953f1a65235f4f38074dfd33c60",
-      "recipeSha256": "25d69dd6d2d301dec5d22b2dcea984a07923e74489ff73106044cf367c3df066"
+      "sha256": "c6d54db9720869d24b8d2ec6c7d0b3182069c3ffc6ccd3272e137ffb2b6feae0",
+      "recipeSha256": "b7d3266ccd0f441a19c0c5689933a2062f68d205a0198f0b4ae5e0b4394fccc1"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s33-Windows.pak",
@@ -8966,14 +8960,14 @@
     {
       "path": "RFClient/Content/Paks/pakchunk1_s33-Windows.ucas",
       "size": 36308352,
-      "sha256": "56eefde0819e0d1f68a54832b3821b5eff026e430e58482572a64f2155d6a612",
-      "recipeSha256": "5806b8e9a446cf6cbcbf0d820c271fe871df69ee8a5b5ff6be872987b0dfc0d7"
+      "sha256": "9bcf652add13a6956559cc48be386a758b98cdaa912d856f061dcf72d63a32f8",
+      "recipeSha256": "4babd6b56496ce1fc5f968a4fdf26ac6ebacf58f54fac2574a244db01ad7e9b5"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s33-Windows.utoc",
       "size": 1375988,
-      "sha256": "31b62b26530f3374e0f39fd8b76efeca8972ebe281a5e9858db6a9e11de2243f",
-      "recipeSha256": "a73c40dc4ebb480b5ea7f760e112ca73fed3d9669ccfaf91f3a254a02c809ee1"
+      "sha256": "fe20a2ffa78035c2169fab5a734b9dd70e078326fd832501a67f500caa39df9d",
+      "recipeSha256": "fad211537a03998beb92d838ab1991c46dcc2def913bb42117db60e21cc1f1ba"
     },
     {
       "path": "RFClient/Content/Paks/pakchunk1_s34-Windows.pak",
